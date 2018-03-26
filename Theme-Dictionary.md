@@ -39,4 +39,4 @@ Type *color*, i.e. RGB (RGBA) in hex string, for example, `#FF0000` is red.
 |warningColor|*color*|color of warning|
 |successColor|*color*|color of success|
 
-**Theme dictionary can be set for different cells separately.**
+**Theme dictionary can be set for different cells/headers/footers separately.**
