@@ -1,1 +1,5 @@
 1. [Introduction](https://github.com/Lessica/XUI/wiki/1.-Introduction)
+2. [Root Dictionary](https://github.com/Lessica/XUI/wiki/2.-Root-Dictionary)
+3. [Theme Dictionary](https://github.com/Lessica/XUI/wiki/3.-Theme-Dictionary)
+4. [Base Cell Properties](https://github.com/Lessica/XUI/wiki/4.-Base-Cell-Properties)
+5. [Read User Defaults](https://github.com/Lessica/XUI/wiki/5.-Read-User-Defaults)
