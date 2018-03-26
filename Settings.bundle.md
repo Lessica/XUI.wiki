@@ -1,0 +1,1 @@
+iOS `Settings.bundle` is completely available in XUI. More details: [Preferences and Settings Programming Guide](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/UserDefaults/Preferences/Preferences.html#//apple_ref/doc/uid/10000059i-CH6-SW5).
