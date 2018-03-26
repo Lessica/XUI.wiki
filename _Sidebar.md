@@ -4,6 +4,7 @@
 2. [Theme Dictionary](https://github.com/Lessica/XUI/wiki/2.-Theme-Dictionary)
 3. [Base Cell Properties](https://github.com/Lessica/XUI/wiki/3.-Base-Cell-Properties)
 4. [Read User Defaults](https://github.com/Lessica/XUI/wiki/4.-Read-User-Defaults)
+5. [Settings.bundle](https://github.com/Lessica/XUI/wiki/5.-Settings.bundle)
 
 ### Cells
 
