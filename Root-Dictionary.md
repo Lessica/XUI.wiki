@@ -3,7 +3,7 @@ The top level of XUI `json` is a dictionary.
 
 |Key|Type|Description|Flags|
 |---|---|---|---|
-|title|*String*|`title` of this view controller|Optional, Localizable|
+|title|*String*|`self.title`|Optional, Localizable|
 |header|*String*|`headerView.headerText`|Optional, Localizable|
 |subheader|*String*|`headerView.subheaderText`|Optional, Localizable|
 |items|*Array \<Dictionary\>*|item dictionary list|\-|
