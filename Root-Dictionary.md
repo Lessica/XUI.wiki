@@ -7,7 +7,7 @@ The top level of XUI `json` is a dictionary.
 |header|*String*|text displayed in the header view|Optional, Localizable|
 |subheader|*String*|subtitle displayed in the header view|Optional, Localizable|
 |items|*Array \<Dictionary\>*|item dictionary list|\-|
-|theme|*Dictionary*|theme dictionary|Optional|
+|theme|*Dictionary*|[theme dictionary](https://github.com/Lessica/XUI/wiki/Theme-Dictionary)|Optional|
 
 
 ``` json
